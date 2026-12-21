@@ -1,0 +1,50 @@
+.eco {
+    padding: 150px 0;
+}
+
+.eco-container {
+    width: 1296px;
+    padding: 0 110px;
+}
+
+.eco-blocks {
+    padding: 60px;
+    display: flex;
+    gap: 60px;
+    background-color: rgba(19, 61, 141, 0.15000000596046448);
+}
+
+.eco-block {}
+
+.eco-block__span {
+    background-color: #133d8d;
+    width: 157px;
+    height: 31px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    font-size: 13px;
+    font-family: HelveticaNeueCyr;
+    font-weight: 500;
+}
+
+.eco-block__title {
+    margin: 40px 0 25px;
+    color: #333333;
+    font-size: 18px;
+    font-family: HelveticaNeueCyr;
+    font-weight: 700;
+}
+
+.eco-block__ul {}
+.eco-block__ul {
+    list-style-image: url("../");
+}
+.eco-block__li {}
+
+.eco-blocks__img {}
+
+.eco-buttons {}
+
+.eco-buttons__btn {}

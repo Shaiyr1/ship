@@ -1,0 +1,49 @@
+@media (max-width: 1024px) {
+    .container {
+        width: 95%;
+        margin: 0 auto;
+    }
+    .header-nav {
+        width: 95%;
+        margin: 0 auto;
+    }
+    .home {
+        width: 100%;
+        height: 822px;
+        padding: 205px 0 100px;
+    }
+    .news {
+        padding: 100px 0 100px;
+    }
+    .public { 
+        padding: 100px 0 100px;
+    }
+    .public-blocks {
+        margin-top: 65px;
+    .public-block {
+        width: 23%;
+    }
+    .news-items {
+        margin-top: 65px;
+    }
+    .news-item {
+        width: 306px;
+        height: 300px;
+        padding: 20px 22px 20px 20px;
+    }
+    
+    .eco-blocks {
+        padding: 20px;
+        justify-content: space-between;
+        gap: 0px;
+    }
+    .eco-blocks__img {
+        width: 50%;
+    }
+    .eco-block__title {
+        margin: 20px 0 15px;
+    }
+    .eco-block__ul {
+        gap: 10px;
+    }
+}

@@ -1,0 +1,28 @@
+@media (max-width: 1024px) {
+    .container {
+        width: 95%;
+        margin: 0 auto;
+    }
+    .header-nav {
+        width: 95%;
+        margin: 0 auto;
+    }
+    .public-block {
+        width: 23%;
+    }
+    .eco-blocks {
+        padding: 20px;
+        justify-content: space-between;
+        gap: 0px;
+    }
+    .eco-blocks__img {
+        width: 50%;
+        height: 100;
+    }
+    .eco-block__title {
+        margin: 20px 0 15px;
+    }
+    .eco-block__ul {
+        gap: 10px;
+    }
+}

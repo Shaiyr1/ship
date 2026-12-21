@@ -1,0 +1,20 @@
+@import url(../fonts/stylesheet.css);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: '';
+    src: url('FileName.eot');
+    src: url('FileName.eot?#iefix') format('embedded-opentype'),
+         url('FileName.woff') format('woff'),
+         url('FileName.ttf') format('truetype'),
+         url('FileName.svg#') format('svg');
+    font-style: normal;
+    font-weight: normal;
+}
+
+
+@import "header";
+@import "home";

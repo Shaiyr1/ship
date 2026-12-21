@@ -1,0 +1,40 @@
+.public {
+    padding: 150px 0 205px;
+}
+
+.public-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.public-head__title {
+    color: #333333;
+    font-size: 36px;
+    font-family: HelveticaNeueCyr;
+    letter-spacing: 5px;
+}
+
+.public-head__link {
+    color: #133d8d;
+    font-size: 18px;
+    font-family: HelveticaNeueCyr;
+    font-weight: 700 !important;
+    text-decoration: none;
+}
+
+.public-blocks {}
+
+.public-block {}
+
+.public-block__img {}
+
+.public-block__datas {}
+
+.public-block__date {}
+
+.public-block__text {}
+
+.public-block__link {}
+
+.public-block__data {}
